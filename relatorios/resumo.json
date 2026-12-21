@@ -1,0 +1,53 @@
+{
+  "commit": "5ece9759f6aa49c7228d7564c0b7a38e94ceb55f",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "data_utc": "2026-12-02T14:32:15.744620+00:00",
+  "dependencias_conferidas": 26,
+  "fontes_preservados": true,
+  "tentativas_registradas_no_controle": 2,
+  "execucoes": {
+    "original": {
+      "coletados": 318,
+      "aprovados": 316,
+      "falhas": [
+        "test_hms_to_degrees_known_values[23-59-59.0-expected_deg4]",
+        "test_dms_to_degrees_known_values[-23-26-21.448-expected4]"
+      ],
+      "conexoes_detectadas": 0,
+      "cobertura": {
+        "covered_lines": 436,
+        "num_statements": 442,
+        "covered_branches": 74,
+        "num_branches": 78
+      },
+      "codigo_pytest": 1
+    },
+    "ajustada": {
+      "coletados": 318,
+      "aprovados": 318,
+      "falhas": [],
+      "conexoes_detectadas": 0,
+      "cobertura": {
+        "covered_lines": 436,
+        "num_statements": 442,
+        "covered_branches": 74,
+        "num_branches": 78
+      },
+      "codigo_pytest": 0
+    },
+    "complementar": {
+      "coletados": 16,
+      "aprovados": 11,
+      "falhas": [
+        "test_timezone_preserves_same_instant",
+        "test_negative_subdegree_dms_round_trip",
+        "test_proleptic_gregorian_round_trip_before_1582",
+        "test_invalid_json_has_uniform_parse_error_contract",
+        "test_invalid_neo_number_has_uniform_parse_error_contract"
+      ],
+      "conexoes_detectadas": 0,
+      "codigo_pytest": 1
+    }
+  }
+}

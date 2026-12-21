@@ -1,0 +1,422 @@
+{
+  "method": "AST: imports declarados em sete modulos, excluindo __init__.py",
+  "modules": {
+    "core.coordinates": {
+      "path": "core/coordinates.py",
+      "imports": [
+        "dataclasses",
+        "math",
+        "utils.conversions"
+      ],
+      "definitions": [
+        {
+          "name": "EquatorialCoord",
+          "line": 37,
+          "end_line": 47
+        },
+        {
+          "name": "HorizontalCoord",
+          "line": 51,
+          "end_line": 55
+        },
+        {
+          "name": "EclipticCoord",
+          "line": 59,
+          "end_line": 63
+        },
+        {
+          "name": "GalacticCoord",
+          "line": 67,
+          "end_line": 71
+        },
+        {
+          "name": "equatorial_to_horizontal",
+          "line": 78,
+          "end_line": 123
+        },
+        {
+          "name": "equatorial_to_ecliptic",
+          "line": 126,
+          "end_line": 155
+        },
+        {
+          "name": "ecliptic_to_equatorial",
+          "line": 158,
+          "end_line": 187
+        },
+        {
+          "name": "equatorial_to_galactic",
+          "line": 190,
+          "end_line": 219
+        },
+        {
+          "name": "angular_separation",
+          "line": 222,
+          "end_line": 253
+        }
+      ]
+    },
+    "core.distance": {
+      "path": "core/distance.py",
+      "imports": [
+        "math",
+        "numpy",
+        "typing",
+        "utils.conversions"
+      ],
+      "definitions": [
+        {
+          "name": "parallax_to_distance_parsec",
+          "line": 25,
+          "end_line": 43
+        },
+        {
+          "name": "parallax_to_distance_ly",
+          "line": 46,
+          "end_line": 48
+        },
+        {
+          "name": "distance_modulus",
+          "line": 55,
+          "end_line": 65
+        },
+        {
+          "name": "distance_from_modulus",
+          "line": 68,
+          "end_line": 79
+        },
+        {
+          "name": "modulus_from_distance",
+          "line": 82,
+          "end_line": 100
+        },
+        {
+          "name": "extinction_corrected_distance",
+          "line": 107,
+          "end_line": 126
+        },
+        {
+          "name": "stellar_distance_3d",
+          "line": 133,
+          "end_line": 162
+        },
+        {
+          "name": "photometric_distances",
+          "line": 169,
+          "end_line": 187
+        }
+      ]
+    },
+    "core.julian_date": {
+      "path": "core/julian_date.py",
+      "imports": [
+        "dataclasses",
+        "datetime",
+        "math",
+        "typing"
+      ],
+      "definitions": [
+        {
+          "name": "JulianDate",
+          "line": 26,
+          "end_line": 42
+        },
+        {
+          "name": "gregorian_to_julian",
+          "line": 49,
+          "end_line": 75
+        },
+        {
+          "name": "julian_to_gregorian",
+          "line": 78,
+          "end_line": 108
+        },
+        {
+          "name": "datetime_to_julian",
+          "line": 111,
+          "end_line": 129
+        },
+        {
+          "name": "julian_to_datetime",
+          "line": 132,
+          "end_line": 159
+        },
+        {
+          "name": "local_sidereal_time",
+          "line": 162,
+          "end_line": 181
+        },
+        {
+          "name": "julian_centuries_j2000",
+          "line": 184,
+          "end_line": 193
+        }
+      ]
+    },
+    "core.magnitude": {
+      "path": "core/magnitude.py",
+      "imports": [
+        "math",
+        "numpy",
+        "typing"
+      ],
+      "definitions": [
+        {
+          "name": "flux_to_magnitude",
+          "line": 43,
+          "end_line": 60
+        },
+        {
+          "name": "magnitude_to_flux",
+          "line": 63,
+          "end_line": 78
+        },
+        {
+          "name": "absolute_magnitude",
+          "line": 85,
+          "end_line": 107
+        },
+        {
+          "name": "apparent_magnitude",
+          "line": 110,
+          "end_line": 132
+        },
+        {
+          "name": "magnitude_difference_to_flux_ratio",
+          "line": 139,
+          "end_line": 144
+        },
+        {
+          "name": "combined_magnitude",
+          "line": 147,
+          "end_line": 164
+        },
+        {
+          "name": "luminosity_solar",
+          "line": 171,
+          "end_line": 186
+        },
+        {
+          "name": "surface_brightness",
+          "line": 189,
+          "end_line": 206
+        },
+        {
+          "name": "magnitudes_to_flux_array",
+          "line": 213,
+          "end_line": 226
+        },
+        {
+          "name": "flux_array_to_magnitudes",
+          "line": 229,
+          "end_line": 247
+        }
+      ]
+    },
+    "core.orbital": {
+      "path": "core/orbital.py",
+      "imports": [
+        "dataclasses",
+        "math",
+        "numpy",
+        "typing"
+      ],
+      "definitions": [
+        {
+          "name": "OrbitalElements",
+          "line": 39,
+          "end_line": 59
+        },
+        {
+          "name": "orbital_period",
+          "line": 66,
+          "end_line": 88
+        },
+        {
+          "name": "orbital_velocity",
+          "line": 91,
+          "end_line": 124
+        },
+        {
+          "name": "escape_velocity",
+          "line": 127,
+          "end_line": 144
+        },
+        {
+          "name": "solve_kepler_equation",
+          "line": 151,
+          "end_line": 185
+        },
+        {
+          "name": "true_anomaly_from_eccentric",
+          "line": 188,
+          "end_line": 210
+        },
+        {
+          "name": "mean_anomaly_at_time",
+          "line": 213,
+          "end_line": 230
+        },
+        {
+          "name": "perihelion_distance",
+          "line": 237,
+          "end_line": 239
+        },
+        {
+          "name": "aphelion_distance",
+          "line": 242,
+          "end_line": 244
+        },
+        {
+          "name": "orbital_energy",
+          "line": 247,
+          "end_line": 264
+        },
+        {
+          "name": "hill_sphere_radius",
+          "line": 267,
+          "end_line": 287
+        }
+      ]
+    },
+    "utils.conversions": {
+      "path": "utils/conversions.py",
+      "imports": [
+        "math",
+        "typing"
+      ],
+      "definitions": [
+        {
+          "name": "degrees_to_radians",
+          "line": 27,
+          "end_line": 29
+        },
+        {
+          "name": "radians_to_degrees",
+          "line": 32,
+          "end_line": 34
+        },
+        {
+          "name": "hms_to_degrees",
+          "line": 37,
+          "end_line": 61
+        },
+        {
+          "name": "degrees_to_hms",
+          "line": 64,
+          "end_line": 79
+        },
+        {
+          "name": "dms_to_degrees",
+          "line": 82,
+          "end_line": 107
+        },
+        {
+          "name": "degrees_to_dms",
+          "line": 110,
+          "end_line": 123
+        },
+        {
+          "name": "normalize_angle",
+          "line": 126,
+          "end_line": 128
+        },
+        {
+          "name": "normalize_angle_signed",
+          "line": 131,
+          "end_line": 136
+        },
+        {
+          "name": "parsec_to_light_years",
+          "line": 143,
+          "end_line": 151
+        },
+        {
+          "name": "light_years_to_parsecs",
+          "line": 154,
+          "end_line": 162
+        },
+        {
+          "name": "au_to_km",
+          "line": 165,
+          "end_line": 167
+        },
+        {
+          "name": "km_to_au",
+          "line": 170,
+          "end_line": 178
+        },
+        {
+          "name": "parsec_to_au",
+          "line": 181,
+          "end_line": 185
+        }
+      ]
+    },
+    "services.nasa_api": {
+      "path": "services/nasa_api.py",
+      "imports": [
+        "__future__",
+        "dataclasses",
+        "requests",
+        "typing"
+      ],
+      "definitions": [
+        {
+          "name": "NASAAPIError",
+          "line": 34,
+          "end_line": 35
+        },
+        {
+          "name": "NASAAPIConnectionError",
+          "line": 38,
+          "end_line": 39
+        },
+        {
+          "name": "NASAAPIHTTPError",
+          "line": 42,
+          "end_line": 43
+        },
+        {
+          "name": "NASAAPIParseError",
+          "line": 46,
+          "end_line": 47
+        },
+        {
+          "name": "ApodData",
+          "line": 55,
+          "end_line": 87
+        },
+        {
+          "name": "NearEarthObject",
+          "line": 91,
+          "end_line": 135
+        },
+        {
+          "name": "NASAAPIClient",
+          "line": 142,
+          "end_line": 266
+        }
+      ]
+    }
+  },
+  "internal_edges": [
+    {
+      "from": "core.coordinates",
+      "to": "utils.conversions"
+    },
+    {
+      "from": "core.distance",
+      "to": "utils.conversions"
+    }
+  ],
+  "domain_modules_without_infrastructure_imports": [
+    "core.coordinates",
+    "core.distance",
+    "core.julian_date",
+    "core.magnitude",
+    "core.orbital",
+    "utils.conversions"
+  ],
+  "limitation": "Nao mede imports dinamicos, chamadas transitivas ou coesao semantica"
+}

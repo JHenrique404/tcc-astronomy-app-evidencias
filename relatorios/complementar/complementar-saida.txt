@@ -1,0 +1,130 @@
+.........FFF.FF.                                                         [100%]
+
+================================== FAILURES ===================================
+
+____________________ test_timezone_preserves_same_instant _____________________
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:65: in test_timezone_preserves_same_instant
+
+    assert datetime_to_julian(local) == pytest.approx(
+
+E   assert 2460310.5 == 2460310.625 ± 1.0e-08
+
+E     
+
+E     comparison failed
+
+E     Obtained: 2460310.5
+
+E     Expected: 2460310.625 ± 1.0e-08
+
+___________________ test_negative_subdegree_dms_round_trip ____________________
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:70: in test_negative_subdegree_dms_round_trip
+
+    assert dms_to_degrees(*degrees_to_dms(-0.5)) == pytest.approx(-0.5)
+
+E   assert 0.5 == -0.5 ± 5.0e-07
+
+E     
+
+E     comparison failed
+
+E     Obtained: 0.5
+
+E     Expected: -0.5 ± 5.0e-07
+
+_______________ test_proleptic_gregorian_round_trip_before_1582 _______________
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:74: in test_proleptic_gregorian_round_trip_before_1582
+
+    assert julian_to_gregorian(gregorian_to_julian(1500, 1, 1.0)) == (
+
+E   assert (1499, 12, 23.0) == (1500, 1, 1.0)
+
+E     
+
+E     At index 0 diff: 1499 != 1500
+
+E     Use -v to get more diff
+
+_____________ test_invalid_json_has_uniform_parse_error_contract ______________
+
+.tmp\tcc-validacao-astronomy\.venv\Lib\site-packages\requests\models.py:1116: in json
+
+    return complexjson.loads(self.text, **kwargs)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py:346: in loads
+
+    return _default_decoder.decode(s)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py:338: in decode
+
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py:356: in raw_decode
+
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+E   json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+
+
+During handling of the above exception, another exception occurred:
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:130: in test_invalid_json_has_uniform_parse_error_contract
+
+    NASAAPIClient(session=session).get_apod()
+
+pessoal\astronomy_app\services\nasa_api.py:228: in get_apod
+
+    data = self._get("/planetary/apod", params)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+pessoal\astronomy_app\services\nasa_api.py:196: in _get
+
+    return response.json()
+
+           ^^^^^^^^^^^^^^^
+
+.tmp\tcc-validacao-astronomy\.venv\Lib\site-packages\requests\models.py:1120: in json
+
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+
+E   requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+__________ test_invalid_neo_number_has_uniform_parse_error_contract ___________
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:144: in test_invalid_neo_number_has_uniform_parse_error_contract
+
+    NearEarthObject.from_dict(payload)
+
+pessoal\astronomy_app\services\nasa_api.py:122: in from_dict
+
+    absolute_magnitude=float(obj["absolute_magnitude_h"]),
+
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+E   ValueError: could not convert string to float: 'invalid'
+
+=========================== short test summary info ===========================
+
+FAILED pessoal/Template_TCC_Unifacens/evidencias/scripts/test_validacao_complementar.py::test_timezone_preserves_same_instant
+
+FAILED pessoal/Template_TCC_Unifacens/evidencias/scripts/test_validacao_complementar.py::test_negative_subdegree_dms_round_trip
+
+FAILED pessoal/Template_TCC_Unifacens/evidencias/scripts/test_validacao_complementar.py::test_proleptic_gregorian_round_trip_before_1582
+
+FAILED pessoal/Template_TCC_Unifacens/evidencias/scripts/test_validacao_complementar.py::test_invalid_json_has_uniform_parse_error_contract
+
+FAILED pessoal/Template_TCC_Unifacens/evidencias/scripts/test_validacao_complementar.py::test_invalid_neo_number_has_uniform_parse_error_contract
+
+5 failed, 11 passed in 7.00s
+

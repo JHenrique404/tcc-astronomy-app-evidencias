@@ -1,0 +1,150 @@
+.....................F................F................................. [ 22%]
+
+........................................................................ [ 45%]
+
+........................................................................ [ 67%]
+
+........................................................................ [ 90%]
+
+..............................                                           [100%]
+
+================================== FAILURES ===================================
+
+_ TestHMSConversions.test_hms_to_degrees_known_values[23-59-59.0-expected_deg4] _
+
+
+
+self = <astronomy_app.tests.test_conversions.TestHMSConversions object at 0x00000272B07FBBC0>
+
+h = 23, m = 59, s = 59.0, expected_deg = 359.9958333 ± 3.6e-04
+
+
+
+    @pytest.mark.parametrize("h, m, s, expected_deg", [
+
+        (0,  0,  0.0,   0.0),
+
+        (6,  0,  0.0,  90.0),
+
+        (12, 0,  0.0, 180.0),
+
+        (18, 0,  0.0, 270.0),
+
+        (23, 59, 59.0, pytest.approx(359.9958333, rel=1e-6)),
+
+        (1,  30, 0.0,  22.5),
+
+        (0,  0, 36.0,   0.15),
+
+    ])
+
+    def test_hms_to_degrees_known_values(
+
+        self, h: int, m: int, s: float, expected_deg: float
+
+    ) -> None:
+
+>       assert hms_to_degrees(h, m, s) == pytest.approx(expected_deg, rel=1e-6)
+
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+E       TypeError: expected value must support abs(...) when relative tolerance is used, got ApproxScalar
+
+
+
+tests\test_conversions.py:86: TypeError
+
+_ TestDMSConversions.test_dms_to_degrees_known_values[-23-26-21.448-expected4] _
+
+
+
+self = <astronomy_app.tests.test_conversions.TestDMSConversions object at 0x00000272B0841370>
+
+d = -23, am = 26, as_ = 21.448, expected = -23.439291 ± 2.3e-04
+
+
+
+    @pytest.mark.parametrize("d, am, as_, expected", [
+
+        (0,    0,  0.0,   0.0),
+
+        (90,   0,  0.0,  90.0),
+
+        (-90,  0,  0.0, -90.0),
+
+        (45,  30,  0.0,  45.5),
+
+        (-23, 26, 21.448, pytest.approx(-23.439291, rel=1e-5)),
+
+        (0,    0, 36.0,   0.01),
+
+    ])
+
+    def test_dms_to_degrees_known_values(
+
+        self, d: int, am: int, as_: float, expected: float
+
+    ) -> None:
+
+>       assert dms_to_degrees(d, am, as_) == pytest.approx(expected, rel=1e-5)
+
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+E       TypeError: expected value must support abs(...) when relative tolerance is used, got ApproxScalar
+
+
+
+tests\test_conversions.py:130: TypeError
+
+=============================== tests coverage ================================
+
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+
+
+Name                   Stmts   Miss Branch BrPart  Cover   Missing
+
+------------------------------------------------------------------
+
+core\__init__.py           0      0      0      0   100%
+
+core\coordinates.py       85      0      8      0   100%
+
+core\distance.py          32      0      4      0   100%
+
+core\julian_date.py       63      3      6      2    93%   93, 155-156
+
+core\magnitude.py         39      0     12      0   100%
+
+core\orbital.py           71      1     18      1    98%   182
+
+services\__init__.py       0      0      0      0   100%
+
+services\nasa_api.py      81      1      8      0    99%   266
+
+utils\__init__.py          0      0      0      0   100%
+
+utils\conversions.py      71      1     22      1    98%   184
+
+------------------------------------------------------------------
+
+TOTAL                    442      6     78      4    98%
+
+Coverage HTML written to dir [ambiente-da-coleta]/Template_TCC_Unifacens\evidencias\htmlcov
+
+Coverage XML written to file [ambiente-da-coleta]/Template_TCC_Unifacens\evidencias\cobertura.xml
+
+Coverage JSON written to file [ambiente-da-coleta]/Template_TCC_Unifacens\evidencias\cobertura.json
+
+=========================== short test summary info ===========================
+
+FAILED tests/test_conversions.py::TestHMSConversions::test_hms_to_degrees_known_values[23-59-59.0-expected_deg4]
+
+FAILED tests/test_conversions.py::TestDMSConversions::test_dms_to_degrees_known_values[-23-26-21.448-expected4]
+
+2 failed, 316 passed in 3.31s
+
+
+
+STDERR
+

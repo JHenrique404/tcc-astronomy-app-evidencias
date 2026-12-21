@@ -1,0 +1,358 @@
+[
+  {
+    "id": "G1",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[0.0-0.0]",
+    "entradas": {
+      "ra_deg": 0.0,
+      "dec_deg": 0.0
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord FK5 com equinócio J2000",
+    "esperado": [
+      96.33726960808245,
+      -60.188551730962004
+    ],
+    "observado": [
+      96.33736787921492,
+      -60.18846521080901
+    ],
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 0.001,
+      "unidade": "grau",
+      "erro_observado": [
+        9.827113245819419e-05,
+        8.652015299759341e-05
+      ]
+    }
+  },
+  {
+    "id": "G2",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[100.0-20.0]",
+    "entradas": {
+      "ra_deg": 100.0,
+      "dec_deg": 20.0
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord FK5 com equinócio J2000",
+    "esperado": [
+      193.78957756922637,
+      6.559484560423454
+    ],
+    "observado": [
+      193.78965689681374,
+      6.559489846646439
+    ],
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 0.001,
+      "unidade": "grau",
+      "erro_observado": [
+        7.932758737183576e-05,
+        5.28622298556769e-06
+      ]
+    }
+  },
+  {
+    "id": "G3",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[266.405--28.936]",
+    "entradas": {
+      "ra_deg": 266.405,
+      "dec_deg": -28.936
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord FK5 com equinócio J2000",
+    "esperado": [
+      0.00014887018771321696,
+      8.701413231499519e-05
+    ],
+    "observado": [
+      0.00021808467290170285,
+      6.091731946088666e-05
+    ],
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 0.001,
+      "unidade": "grau",
+      "erro_observado": [
+        6.92144851939247e-05,
+        2.609681285410853e-05
+      ]
+    }
+  },
+  {
+    "id": "G4",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[101.287--16.716]",
+    "entradas": {
+      "ra_deg": 101.287,
+      "dec_deg": -16.716
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord FK5 com equinócio J2000",
+    "esperado": [
+      227.2301122767539,
+      -8.890367330188036
+    ],
+    "observado": [
+      227.23016955579484,
+      -8.890411385020403
+    ],
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 0.001,
+      "unidade": "grau",
+      "erro_observado": [
+        5.7279040930779956e-05,
+        4.405483236702423e-05
+      ]
+    }
+  },
+  {
+    "id": "JD1",
+    "pytest_id": "test_julian_utc_against_astropy[dt0]",
+    "entradas": {
+      "datetime_utc": "1970-01-01T00:00:00+00:00"
+    },
+    "origem_expectativa": "Astropy 8.0.3, Time com escala UTC e atributo escalar jd",
+    "esperado": 2440587.5,
+    "observado": 2440587.5,
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 1e-08,
+      "unidade": "dia",
+      "erro_observado": 0.0
+    }
+  },
+  {
+    "id": "JD2",
+    "pytest_id": "test_julian_utc_against_astropy[dt1]",
+    "entradas": {
+      "datetime_utc": "2000-01-01T12:00:00+00:00"
+    },
+    "origem_expectativa": "Astropy 8.0.3, Time com escala UTC e atributo escalar jd",
+    "esperado": 2451545.0,
+    "observado": 2451545.0,
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 1e-08,
+      "unidade": "dia",
+      "erro_observado": 0.0
+    }
+  },
+  {
+    "id": "JD3",
+    "pytest_id": "test_julian_utc_against_astropy[dt2]",
+    "entradas": {
+      "datetime_utc": "2024-03-20T06:30:00+00:00"
+    },
+    "origem_expectativa": "Astropy 8.0.3, Time com escala UTC e atributo escalar jd",
+    "esperado": 2460389.7708333335,
+    "observado": 2460389.7708333335,
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 1e-08,
+      "unidade": "dia",
+      "erro_observado": 0.0
+    }
+  },
+  {
+    "id": "S1",
+    "pytest_id": "test_separation_against_astropy[coordinates0]",
+    "entradas": {
+      "ra1_deg": 101.287,
+      "dec1_deg": -16.716,
+      "ra2_deg": 95.988,
+      "dec2_deg": -52.696
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord.separation em graus",
+    "esperado": 36.22121943459567,
+    "observado": 36.22121943459567,
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 1e-10,
+      "unidade": "grau",
+      "erro_observado": 0.0
+    }
+  },
+  {
+    "id": "S2",
+    "pytest_id": "test_separation_against_astropy[coordinates1]",
+    "entradas": {
+      "ra1_deg": 359.0,
+      "dec1_deg": 0.0,
+      "ra2_deg": 1.0,
+      "dec2_deg": 0.0
+    },
+    "origem_expectativa": "Astropy 8.0.3, SkyCoord.separation em graus",
+    "esperado": 1.9999999999999918,
+    "observado": 1.9999999999999918,
+    "impacto": "Concordância para a entrada selecionada.",
+    "status": "passou",
+    "tolerancia": {
+      "valor": 1e-10,
+      "unidade": "grau",
+      "erro_observado": 0.0
+    }
+  },
+  {
+    "id": "F1",
+    "pytest_id": "test_timezone_preserves_same_instant",
+    "entradas": {
+      "entrada_local": "2024-01-01T00:00:00-03:00",
+      "entrada_utc": "2024-01-01T03:00:00+00:00"
+    },
+    "origem_expectativa": "Invariante do mesmo instante sob mudança de fuso",
+    "esperado": 2460310.625,
+    "observado": 2460310.5,
+    "impacto": "Deslocamento de 0,125 dia (3 h).",
+    "status": "falhou",
+    "tolerancia": {
+      "absoluta_dia": 1e-08,
+      "relativa": 0
+    },
+    "mensagem_junit": "assert 2460310.5 == 2460310.625 ± 1.0e-08\n  \n  comparison failed\n  Obtained: 2460310.5\n  Expected: 2460310.625 ± 1.0e-08"
+  },
+  {
+    "id": "F2",
+    "pytest_id": "test_negative_subdegree_dms_round_trip",
+    "entradas": {
+      "angulo_graus": -0.5
+    },
+    "origem_expectativa": "Invariante de ida e volta da representação sexagesimal",
+    "esperado": -0.5,
+    "observado": 0.5,
+    "impacto": "Perda do sinal quando o grau inteiro é zero.",
+    "status": "falhou",
+    "tolerancia": {
+      "margem_efetiva_graus": 5e-07
+    },
+    "mensagem_junit": "assert 0.5 == -0.5 ± 5.0e-07\n  \n  comparison failed\n  Obtained: 0.5\n  Expected: -0.5 ± 5.0e-07"
+  },
+  {
+    "id": "F3",
+    "pytest_id": "test_proleptic_gregorian_round_trip_before_1582",
+    "entradas": {
+      "data": [
+        1500,
+        1,
+        1.0
+      ]
+    },
+    "origem_expectativa": "Convenção gregoriana proléptica definida no caso e invariante de ida e volta",
+    "esperado": [
+      1500,
+      1,
+      1.0
+    ],
+    "observado": [
+      1499,
+      12,
+      23.0
+    ],
+    "impacto": "A ida e a volta usam convenções diferentes.",
+    "status": "falhou",
+    "mensagem_junit": "assert (1499, 12, 23.0) == (1500, 1, 1.0)\n  \n  At index 0 diff: 1499 != 1500\n  Use -v to get more diff"
+  },
+  {
+    "id": "F4",
+    "pytest_id": "test_invalid_json_has_uniform_parse_error_contract",
+    "entradas": {
+      "status_http": 200,
+      "corpo": "not-json"
+    },
+    "origem_expectativa": "Proposta do estudo para uniformizar falhas de interpretação",
+    "esperado": "NASAAPIParseError",
+    "observado": "requests.exceptions.JSONDecodeError",
+    "impacto": "A captura da família NASAAPIError não cobre o corpo inválido.",
+    "status": "falhou",
+    "mensagem_junit": "requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "F5",
+    "pytest_id": "test_invalid_neo_number_has_uniform_parse_error_contract",
+    "entradas": {
+      "id": "test",
+      "name": "synthetic",
+      "absolute_magnitude_h": "invalid",
+      "estimated_diameter": {
+        "kilometers": {
+          "estimated_diameter_min": 1,
+          "estimated_diameter_max": 2
+        }
+      },
+      "is_potentially_hazardous_asteroid": false,
+      "close_approach_data": [
+        {
+          "close_approach_date": "2024-01-01",
+          "miss_distance": {
+            "kilometers": "1"
+          },
+          "relative_velocity": {
+            "kilometers_per_hour": "1"
+          }
+        }
+      ]
+    },
+    "origem_expectativa": "Proposta do estudo para uniformizar falhas de interpretação",
+    "esperado": "NASAAPIParseError",
+    "observado": "ValueError",
+    "impacto": "Erro de conversão escapa da família do cliente.",
+    "status": "falhou",
+    "mensagem_junit": "ValueError: could not convert string to float: 'invalid'"
+  },
+  {
+    "id": "A1",
+    "pytest_id": "test_session_substitution_without_production_changes",
+    "entradas": {
+      "corpo": {
+        "date": "2024-01-01",
+        "title": "Fixture TCC",
+        "explanation": "Synthetic response",
+        "url": "https://example.org/image",
+        "media_type": "image"
+      },
+      "variantes": [
+        "DirectSession",
+        "Requests com MemoryAdapter"
+      ],
+      "data_explicita": null,
+      "chave_sintetica": "TCC_TEST"
+    },
+    "origem_expectativa": "Cenário C2 para o ponto de injeção observado",
+    "esperado": "ApodData igual, uma chamada ao endpoint /planetary/apod com chave sintética e timeout de 10 s",
+    "observado": "ApodData igual, uma chamada ao endpoint /planetary/apod com chave sintética e timeout de 10 s",
+    "impacto": "Cliente exercitado com duas sessões sem editar produção.",
+    "status": "passou"
+  },
+  {
+    "id": "A2",
+    "pytest_id": "test_domain_imports_no_infrastructure_modules",
+    "entradas": {
+      "modulos": [
+        "core.coordinates",
+        "core.distance",
+        "core.julian_date",
+        "core.magnitude",
+        "core.orbital",
+        "utils.conversions"
+      ],
+      "prefixos": [
+        "requests",
+        "services",
+        "socket",
+        "urllib",
+        "http",
+        "subprocess"
+      ]
+    },
+    "origem_expectativa": "Critério estático de separação usado em D1",
+    "esperado": "Nenhum import direto com os prefixos selecionados",
+    "observado": "Nenhum import direto com os prefixos selecionados",
+    "impacto": "Sustenta D1 no recorte analisado.",
+    "status": "passou"
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "case": "G1",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[0.0-0.0]",
+    "inputs": {
+      "ra_deg": 0.0,
+      "dec_deg": 0.0
+    },
+    "expected": [
+      96.33726960808245,
+      -60.188551730962004
+    ],
+    "observed": [
+      96.33736787921492,
+      -60.18846521080901
+    ],
+    "error": [
+      9.827113245819419e-05,
+      8.652015299759341e-05
+    ],
+    "tolerance": 0.001,
+    "unit": "grau",
+    "passed": true
+  },
+  {
+    "case": "G2",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[100.0-20.0]",
+    "inputs": {
+      "ra_deg": 100.0,
+      "dec_deg": 20.0
+    },
+    "expected": [
+      193.78957756922637,
+      6.559484560423454
+    ],
+    "observed": [
+      193.78965689681374,
+      6.559489846646439
+    ],
+    "error": [
+      7.932758737183576e-05,
+      5.28622298556769e-06
+    ],
+    "tolerance": 0.001,
+    "unit": "grau",
+    "passed": true
+  },
+  {
+    "case": "G3",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[266.405--28.936]",
+    "inputs": {
+      "ra_deg": 266.405,
+      "dec_deg": -28.936
+    },
+    "expected": [
+      0.00014887018771321696,
+      8.701413231499519e-05
+    ],
+    "observed": [
+      0.00021808467290170285,
+      6.091731946088666e-05
+    ],
+    "error": [
+      6.92144851939247e-05,
+      2.609681285410853e-05
+    ],
+    "tolerance": 0.001,
+    "unit": "grau",
+    "passed": true
+  },
+  {
+    "case": "G4",
+    "pytest_id": "test_galactic_against_astropy_fk5_j2000[101.287--16.716]",
+    "inputs": {
+      "ra_deg": 101.287,
+      "dec_deg": -16.716
+    },
+    "expected": [
+      227.2301122767539,
+      -8.890367330188036
+    ],
+    "observed": [
+      227.23016955579484,
+      -8.890411385020403
+    ],
+    "error": [
+      5.7279040930779956e-05,
+      4.405483236702423e-05
+    ],
+    "tolerance": 0.001,
+    "unit": "grau",
+    "passed": true
+  },
+  {
+    "case": "JD1",
+    "pytest_id": "test_julian_utc_against_astropy[dt0]",
+    "inputs": {
+      "datetime_utc": "1970-01-01T00:00:00+00:00"
+    },
+    "expected": 2440587.5,
+    "observed": 2440587.5,
+    "error": 0.0,
+    "tolerance": 1e-08,
+    "unit": "dia",
+    "passed": true
+  },
+  {
+    "case": "JD2",
+    "pytest_id": "test_julian_utc_against_astropy[dt1]",
+    "inputs": {
+      "datetime_utc": "2000-01-01T12:00:00+00:00"
+    },
+    "expected": 2451545.0,
+    "observed": 2451545.0,
+    "error": 0.0,
+    "tolerance": 1e-08,
+    "unit": "dia",
+    "passed": true
+  },
+  {
+    "case": "JD3",
+    "pytest_id": "test_julian_utc_against_astropy[dt2]",
+    "inputs": {
+      "datetime_utc": "2024-03-20T06:30:00+00:00"
+    },
+    "expected": 2460389.7708333335,
+    "observed": 2460389.7708333335,
+    "error": 0.0,
+    "tolerance": 1e-08,
+    "unit": "dia",
+    "passed": true
+  },
+  {
+    "case": "S1",
+    "pytest_id": "test_separation_against_astropy[coordinates0]",
+    "inputs": {
+      "ra1_deg": 101.287,
+      "dec1_deg": -16.716,
+      "ra2_deg": 95.988,
+      "dec2_deg": -52.696
+    },
+    "expected": 36.22121943459567,
+    "observed": 36.22121943459567,
+    "error": 0.0,
+    "tolerance": 1e-10,
+    "unit": "grau",
+    "passed": true
+  },
+  {
+    "case": "S2",
+    "pytest_id": "test_separation_against_astropy[coordinates1]",
+    "inputs": {
+      "ra1_deg": 359.0,
+      "dec1_deg": 0.0,
+      "ra2_deg": 1.0,
+      "dec2_deg": 0.0
+    },
+    "expected": 1.9999999999999918,
+    "observed": 1.9999999999999918,
+    "error": 0.0,
+    "tolerance": 1e-10,
+    "unit": "grau",
+    "passed": true
+  }
+]

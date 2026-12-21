@@ -1,0 +1,9 @@
+{
+  "policy": "socket.connect e connect_ex bloqueados",
+  "attempt_count": 2,
+  "attempts": [
+    "('127.0.0.1', 9)",
+    "('127.0.0.1', 9)"
+  ],
+  "pytest_exit_code": 0
+}

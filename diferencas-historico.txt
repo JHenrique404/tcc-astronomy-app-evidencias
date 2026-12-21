@@ -1,0 +1,5 @@
+ .gitignore                  |   3 +
+ ARTIGO_CIENTIFICO_FACENS.md | 311 --------------------------------------------
+ CONTEXTO_SESSAO.md          | 268 --------------------------------------
+ 3 files changed, 3 insertions(+), 579 deletions(-)
+

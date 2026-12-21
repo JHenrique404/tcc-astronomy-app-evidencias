@@ -1,0 +1,44 @@
+5ece9759f6aa49c7228d7564c0b7a38e94ceb55f 2026-05-17T21:02:33-03:00 Update gitignore
+
+M	.gitignore
+48ffb4d704ad76d36d98ea23b6ce85e0bac48856 2026-05-17T21:01:25-03:00 Update gitignore
+
+M	.gitignore
+5ef6f5a99d30695375facd8d9e9a3518e2217e10 2026-05-17T21:00:06-03:00 Update gitignore
+
+M	.gitignore
+D	ARTIGO_CIENTIFICO_FACENS.md
+29ed7c6bbb5f1127a43f2a9a6abf254d66247aed 2026-05-17T20:57:48-03:00 Remove context
+
+D	CONTEXTO_SESSAO.md
+a761a4813a153906915dae2c72d60293ee210308 2026-05-17T20:56:26-03:00 Update gitignore
+
+M	.gitignore
+4b3714019095771f8b1ee7fddf7291e944e58f41 2026-05-17T20:43:06-03:00 Initial commit
+
+A	.gitignore
+A	ARTIGO_CIENTIFICO_FACENS.md
+A	CONTEXTO_SESSAO.md
+A	README.md
+A	__init__.py
+A	conftest.py
+A	core/__init__.py
+A	core/coordinates.py
+A	core/distance.py
+A	core/julian_date.py
+A	core/magnitude.py
+A	core/orbital.py
+A	pytest.ini
+A	requirements.txt
+A	services/__init__.py
+A	services/nasa_api.py
+A	tests/__init__.py
+A	tests/test_conversions.py
+A	tests/test_coordinates.py
+A	tests/test_distance.py
+A	tests/test_julian_date.py
+A	tests/test_magnitude.py
+A	tests/test_nasa_api.py
+A	tests/test_orbital.py
+A	utils/__init__.py
+A	utils/conversions.py

@@ -1,0 +1,33 @@
+{
+  "command": [
+    "[ambiente-da-coleta]\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-o",
+    "addopts=",
+    "-p",
+    "pytest_cov.plugin",
+    "-p",
+    "bloqueio_rede",
+    "--cov=core",
+    "--cov=utils",
+    "--cov=services",
+    "--cov-branch",
+    "--cov-report=term-missing",
+    "--cov-report=xml:[evidencias-da-coleta]\\apos-ajuste-testes\\cobertura.xml",
+    "--cov-report=json:[evidencias-da-coleta]\\apos-ajuste-testes\\cobertura.json",
+    "--cov-report=html:[evidencias-da-coleta]\\apos-ajuste-testes\\htmlcov",
+    "--junitxml=[evidencias-da-coleta]\\apos-ajuste-testes\\testes-junit.xml",
+    "-q"
+  ],
+  "cwd": "[ambiente-da-coleta]\\copia-ajuste-testes",
+  "exit_code": 0,
+  "wall_seconds": 6.5532986000034725,
+  "date_utc": "2026-11-24T14:54:30.088516+00:00",
+  "env_overrides": {
+    "PYTHONPATH": "[evidencias-da-coleta]\\scripts",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "TCC_NETWORK_REPORT": "[evidencias-da-coleta]\\apos-ajuste-testes\\rede-suite.json",
+    "COVERAGE_FILE": "[evidencias-da-coleta]\\apos-ajuste-testes\\.coverage"
+  }
+}

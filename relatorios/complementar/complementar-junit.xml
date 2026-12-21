@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="16" time="6.150" timestamp="2026-11-24T11:55:39.204859-03:00"><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_galactic_against_astropy_fk5_j2000[0.0-0.0]" time="0.009" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_galactic_against_astropy_fk5_j2000[100.0-20.0]" time="0.006" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_galactic_against_astropy_fk5_j2000[266.405--28.936]" time="0.009" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_galactic_against_astropy_fk5_j2000[101.287--16.716]" time="0.012" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_julian_utc_against_astropy[dt0]" time="0.003" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_julian_utc_against_astropy[dt1]" time="0.008" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_julian_utc_against_astropy[dt2]" time="0.002" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_separation_against_astropy[coordinates0]" time="0.004" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_separation_against_astropy[coordinates1]" time="0.005" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_timezone_preserves_same_instant" time="0.006"><failure message="assert 2460310.5 == 2460310.625 ± 1.0e-08&#10;  &#10;  comparison failed&#10;  Obtained: 2460310.5&#10;  Expected: 2460310.625 ± 1.0e-08">pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:65: in test_timezone_preserves_same_instant
+
+    assert datetime_to_julian(local) == pytest.approx(
+
+E   assert 2460310.5 == 2460310.625 ± 1.0e-08
+
+E     
+
+E     comparison failed
+
+E     Obtained: 2460310.5
+
+E     Expected: 2460310.625 ± 1.0e-08</failure></testcase><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_negative_subdegree_dms_round_trip" time="0.001"><failure message="assert 0.5 == -0.5 ± 5.0e-07&#10;  &#10;  comparison failed&#10;  Obtained: 0.5&#10;  Expected: -0.5 ± 5.0e-07">pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:70: in test_negative_subdegree_dms_round_trip
+
+    assert dms_to_degrees(*degrees_to_dms(-0.5)) == pytest.approx(-0.5)
+
+E   assert 0.5 == -0.5 ± 5.0e-07
+
+E     
+
+E     comparison failed
+
+E     Obtained: 0.5
+
+E     Expected: -0.5 ± 5.0e-07</failure></testcase><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_proleptic_gregorian_round_trip_before_1582" time="0.001"><failure message="assert (1499, 12, 23.0) == (1500, 1, 1.0)&#10;  &#10;  At index 0 diff: 1499 != 1500&#10;  Use -v to get more diff">pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:74: in test_proleptic_gregorian_round_trip_before_1582
+
+    assert julian_to_gregorian(gregorian_to_julian(1500, 1, 1.0)) == (
+
+E   assert (1499, 12, 23.0) == (1500, 1, 1.0)
+
+E     
+
+E     At index 0 diff: 1499 != 1500
+
+E     Use -v to get more diff</failure></testcase><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_session_substitution_without_production_changes" time="0.006" /><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_invalid_json_has_uniform_parse_error_contract" time="0.002"><failure message="requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)">.tmp\tcc-validacao-astronomy\.venv\Lib\site-packages\requests\models.py:1116: in json
+
+    return complexjson.loads(self.text, **kwargs)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py:346: in loads
+
+    return _default_decoder.decode(s)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py:338: in decode
+
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[perfil-local]\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py:356: in raw_decode
+
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+E   json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+
+
+During handling of the above exception, another exception occurred:
+
+pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:130: in test_invalid_json_has_uniform_parse_error_contract
+
+    NASAAPIClient(session=session).get_apod()
+
+pessoal\astronomy_app\services\nasa_api.py:228: in get_apod
+
+    data = self._get("/planetary/apod", params)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+pessoal\astronomy_app\services\nasa_api.py:196: in _get
+
+    return response.json()
+
+           ^^^^^^^^^^^^^^^
+
+.tmp\tcc-validacao-astronomy\.venv\Lib\site-packages\requests\models.py:1120: in json
+
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+
+E   requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)</failure></testcase><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_invalid_neo_number_has_uniform_parse_error_contract" time="0.005"><failure message="ValueError: could not convert string to float: 'invalid'">pessoal\Template_TCC_Unifacens\evidencias\scripts\test_validacao_complementar.py:144: in test_invalid_neo_number_has_uniform_parse_error_contract
+
+    NearEarthObject.from_dict(payload)
+
+pessoal\astronomy_app\services\nasa_api.py:122: in from_dict
+
+    absolute_magnitude=float(obj["absolute_magnitude_h"]),
+
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+E   ValueError: could not convert string to float: 'invalid'</failure></testcase><testcase classname="pessoal.Template_TCC_Unifacens.evidencias.scripts.test_validacao_complementar" name="test_domain_imports_no_infrastructure_modules" time="0.049" /></testsuite></testsuites>

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "[ambiente-da-coleta]\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-o",
+    "addopts=",
+    "-p",
+    "bloqueio_rede",
+    "[evidencias-da-coleta]\\scripts\\test_validacao_complementar.py",
+    "--junitxml=[evidencias-da-coleta]\\complementar-junit.xml",
+    "-q",
+    "--tb=short"
+  ],
+  "cwd": "[diretorio-de-trabalho]",
+  "environment": {
+    "PYTHONPATH": "[fontes-da-coleta];[evidencias-da-coleta]\\scripts",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "TCC_NETWORK_REPORT": "[evidencias-da-coleta]\\rede-complementar.json",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "timestamp_from_junit": "2026-11-24T11:55:39.204859-03:00",
+  "pytest_exit_code": 1,
+  "junit_seconds": 6.15,
+  "metadata_recorded_after_execution": true
+}
